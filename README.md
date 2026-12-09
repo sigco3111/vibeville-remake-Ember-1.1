@@ -1,4 +1,4 @@
-# VIBEVILLE 리메이크
+# VIBEVILLE 뮤즈 엠버 1.1 Free
 
 브라우저에서 자유롭게 탐험할 수 있는 스타일라이즈 3D 해안 마을 **VIBEVILLE**을
 Three.js(TypeScript + Vite, WebGL2)로 재구현한 프로젝트입니다. Danny Postma의
@@ -10,7 +10,7 @@ VIBEVILLE 영상 스틸 16장을 참조 프레임 삼아, 두 개의 장면(**�
 
 - **실행 주소 (GitHub Pages)**: https://sigco3111.github.io/vibeville-remake-Ember-1.1/
 - **원본 콘셉트**: Danny Postma의 VIBEVILLE ([X 게시물](https://x.com/dannypostma/status/2125521082711244920))
-- **리메이크 챌린지 프롬프트**: [vibeville.ynot.games/remake/en](https://vibeville.ynot.games/remake/en/)
+- **리메이크 챌린지 원본 프롬프트**: 아래에서 전문 보기
 
 ## 목차
 
@@ -308,14 +308,10 @@ pnpm dev        # http://0.0.0.0:5288 개발 서버
 - 이 저장소의 코드와 생성 에셋: 별도 LICENSE 파일 없음(라이선스 미표기).
 - 원본 콘셉트: Danny Postma의 VIBEVILLE
   ([원본 영상 게시물](https://x.com/dannypostma/status/2125521082711244920)).
-- 제작 지침: [vibeville.ynot.games 리메이크 챌린지](https://vibeville.ynot.games/remake/en/)
-  의 원본 프롬프트(아래 전문 보관)와 참조 프레임 16장(`refs/`).
+- 제작 지침: 리메이크 챌린지 원본 프롬프트 전문과 참조 프레임 16장(`refs/`).
 - 런타임 라이브러리: [three.js](https://threejs.org/)(MIT).
 
 ## 원본 프롬프트
-
-이 프로젝트는 아래 원본 프롬프트(출처:
-https://vibeville.ynot.games/remake/en/)를 지침으로 한 번의 패스로 제작했습니다.
 
 <details>
 <summary>원본 프롬프트 전문 보기</summary>
