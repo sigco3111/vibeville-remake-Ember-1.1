@@ -10,7 +10,7 @@ VIBEVILLE 영상 스틸 16장을 참조 프레임 삼아, 두 개의 장면(**�
 
 - **실행 주소 (GitHub Pages)**: https://sigco3111.github.io/vibeville-remake-Ember-1.1/
 - **원본 콘셉트**: Danny Postma의 VIBEVILLE ([X 게시물](https://x.com/dannypostma/status/2125521082711244920))
-- **리메이크 챌린지 원본 프롬프트**: 아래에서 전문 보기 >
+- **리메이크 챌린지 원본 프롬프트**: https://vibeville.ynot.games/remake/en/
 
 ## 목차
 
