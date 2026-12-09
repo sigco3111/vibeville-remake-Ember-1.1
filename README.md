@@ -3,7 +3,7 @@
 브라우저에서 자유롭게 탐험할 수 있는 스타일라이즈 3D 해안 마을 **VIBEVILLE**을
 Three.js(TypeScript + Vite, WebGL2)로 재구현한 프로젝트입니다. 두 개의 장면
 (**Saffron Reach** — 염색공 마을, **Tern Inlet** — 강변 포구)과 세 가지 시간대
-(**Daylight / Dusk / Night**), 밀짚모자와 빨간 스카프, 큰 배낭을 맨 여행자와
+(**낮 / 황혼 / 밤**), 밀짚모자와 빨간 스카프, 큰 배낭을 맨 여행자와
 그 뒤를 따르는 거위 네 마리가 포함됩니다.
 
 - **원본/출처**: [vibeville.ynot.games/remake/en](https://vibeville.ynot.games/remake/en/)

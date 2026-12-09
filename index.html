@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="ko">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -32,7 +32,7 @@
       #panel .divider { width:1px; background:rgba(90,100,80,.35); margin:2px 2px; }
       #sceneName {
         position:fixed; left:34px; bottom:26px; z-index:10; pointer-events:none;
-        font-family: Georgia, "Times New Roman", serif; font-size:clamp(34px, 4.6vw, 62px);
+        font-family: Georgia, "Times New Roman", "Noto Serif KR", "AppleMyungjo", serif; font-size:clamp(34px, 4.6vw, 62px);
         color:#fdf6e3; text-shadow:0 2px 10px rgba(10,30,20,.45), 0 1px 2px rgba(10,30,20,.5);
       }
       #hint {
@@ -61,20 +61,20 @@
       <span>VIBEVILLE</span>
     </div>
     <div id="panel" class="ui">
-      <select id="sceneSelect" aria-label="Scene">
-        <option value="saffron">Saffron Reach</option>
-        <option value="tern">Tern Inlet</option>
+      <select id="sceneSelect" aria-label="장면">
+        <option value="saffron">사프론 리치</option>
+        <option value="tern">턴 인렛</option>
       </select>
       <div class="divider"></div>
-      <select id="lightSelect" aria-label="Time of day">
-        <option value="day">Daylight</option>
-        <option value="dusk">Dusk</option>
-        <option value="night">Night</option>
+      <select id="lightSelect" aria-label="시간대">
+        <option value="day">낮</option>
+        <option value="dusk">황혼</option>
+        <option value="night">밤</option>
       </select>
     </div>
-    <div id="sceneName" class="ui">Saffron Reach</div>
+    <div id="sceneName" class="ui">사프론 리치</div>
     <div id="hint" class="ui">
-      <span>Drag to orbit</span><span>Scroll to zoom</span><span>WASD to walk</span><span>H to hide</span>
+      <span>드래그: 회전</span><span>스크롤: 확대</span><span>WASD: 걷기</span><span>H: 숨기기</span>
     </div>
     <script type="module" src="/src/main.ts"></script>
   </body>

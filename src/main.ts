@@ -372,7 +372,7 @@ function setScene(name: SceneName, moveCameraToDefault = false) {
   const sel = document.getElementById('sceneSelect') as HTMLSelectElement;
   if (sel) sel.value = name;
   const label = document.getElementById('sceneName');
-  if (label) label.textContent = name === 'saffron' ? 'Saffron Reach' : 'Tern Inlet';
+  if (label) label.textContent = name === 'saffron' ? '사프론 리치' : '턴 인렛';
   if (moveCameraToDefault) {
     const p = PRESETS[name === 'saffron' ? 'saffron_t00' : 'tern_t10'];
     camera.position.set(...p.pos);
