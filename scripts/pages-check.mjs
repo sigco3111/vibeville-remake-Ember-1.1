@@ -1,0 +1,10 @@
+import { chromium } from 'playwright';
+const browser = await chromium.launch({ channel: 'chrome', headless: true });
+const page = await browser.newPage({ viewport: { width: 1280, height: 720 } });
+page.on('pageerror', (e) => console.log('[pageerror]', e.message));
+await page.goto('https://sigco3111.github.io/vibeville-remake-Ember-1.1/', { timeout: 60000 });
+await page.waitForFunction(() => window.__VIBEVILLE__?.ready === true, null, { timeout: 90000 });
+const stats = await page.evaluate(() => window.__VIBEVILLE__.getStats());
+console.log(JSON.stringify(stats));
+await page.screenshot({ path: 'shots/pages_live.png' });
+await browser.close();
