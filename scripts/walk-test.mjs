@@ -1,0 +1,18 @@
+import { chromium } from 'playwright';
+const browser = await chromium.launch({ channel: 'chrome', headless: true });
+const page = await browser.newPage({ viewport: { width: 1280, height: 720 } });
+await page.goto('http://localhost:5288');
+await page.waitForFunction(() => window.__VIBEVILLE__?.ready === true, null, { timeout: 60000 });
+const before = await page.evaluate(() => window.__VIBEVILLE__.getState().traveler.pos);
+await page.mouse.click(640, 360);
+await page.keyboard.down('w');
+await page.waitForTimeout(1600);
+await page.keyboard.up('w');
+await page.waitForTimeout(300);
+const after = await page.evaluate(() => window.__VIBEVILLE__.getState().traveler.pos);
+console.log('before', before.map((n) => n.toFixed(2)).join(','));
+console.log('after ', after.map((n) => n.toFixed(2)).join(','));
+const d = Math.hypot(after[0] - before[0], after[2] - before[2]);
+console.log(`walked ${d.toFixed(2)} m`);
+await browser.close();
+if (d < 3) process.exit(1);

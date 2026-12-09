@@ -1,0 +1,30 @@
+[
+  {
+    "before": {
+      "fps": 59,
+      "avgFrameMs": 16.9,
+      "drawCalls": 729,
+      "triangles": 80125,
+      "geometries": 1630,
+      "textures": 27,
+      "programs": 131,
+      "contextLost": false,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)",
+      "scene": "saffron",
+      "lighting": "day"
+    },
+    "after": {
+      "fps": 60,
+      "avgFrameMs": 16.7,
+      "drawCalls": 490,
+      "triangles": 69718,
+      "geometries": 1630,
+      "textures": 27,
+      "programs": 131,
+      "contextLost": false,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)",
+      "scene": "tern",
+      "lighting": "day"
+    }
+  }
+]
